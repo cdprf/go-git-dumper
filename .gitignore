@@ -1,0 +1,67 @@
+# Binaries
+*.exe
+*.dll
+*.so
+*.dylib
+
+# Build artifacts
+bin/
+dist/
+build/
+
+# Go specific
+*.mod
+*.sum
+vendor/
+coverage.out
+*.prof
+*.trace
+*.test
+
+# IDE specific
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+
+# OS specific
+Thumbs.db
+ehthumbs.db
+Icon?
+desktop.ini
+
+# Temporary files
+*.tmp
+*.temp
+*~
+*.bak
+
+# Log files
+*.log
+logs/
+
+# Output directories
+output/
+downloads/
+extracted/
+tmp/
+temp/
+
+# Editor backup files
+*~
+*.bak
+*.orig
+*.rej
+*.pyc
+*.pyo
+__pycache__/
+
+# Local configuration files
+.env
+.local
+config.json
+settings.json
+
+# Test coverage
+coverage.html
